@@ -1,0 +1,31 @@
+.App {
+  font-family: Arial, sans-serif;
+}
+
+/* NAV BUTTONS */
+.navBtn {
+  background-color: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  font-size: 14px;
+}
+
+.navBtn:hover {
+  background-color: white;
+  color: #1e3a8a;
+}
+
+/* LOGOUT BUTTON */
+.logout {
+  background-color: #ef4444;
+  border: none;
+}
+
+.logout:hover {
+  background-color: #dc2626;
+  color: white;
+}
